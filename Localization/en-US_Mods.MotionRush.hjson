@@ -1,0 +1,37 @@
+Mods: {
+    MotionRush: {
+        Items: {
+            GaleSoles: {
+                DisplayName: Gale Soles
+                Tooltip: Greatly increases running speed and acceleration, and boosts jump height
+            }
+            VeilstepCloak: {
+                DisplayName: Veilstep Cloak
+                Tooltip: Allows the wearer to dash through enemies
+            }
+            ZephyrWings: {
+                DisplayName: Zephyr Wings
+                Tooltip: Allows flight and slow fall, with swift horizontal speed
+            }
+            KineticEmblem: {
+                DisplayName: Kinetic Emblem
+                Tooltip:
+                    '''
+                    Greatly increases running speed and acceleration
+                    Allows the wearer to dash through enemies
+                    Allows flight and slow fall
+                    '''
+            }
+            ZephyrElixir: {
+                DisplayName: Zephyr Elixir
+                Tooltip: Grants a 10 minute boost to movement speed and jump height
+            }
+        }
+        Buffs: {
+            Tailwind: {
+                DisplayName: Tailwind
+                Description: Movement speed, acceleration and jump height increased
+            }
+        }
+    }
+}

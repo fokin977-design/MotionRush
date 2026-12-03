@@ -1,0 +1,10 @@
+Motion Rush — a small mobility-focused content mod that blends in with vanilla Terraria.
+
+Adds:
+- Gale Soles — high-tier sprint accessory with extra acceleration and jump height.
+- Veilstep Cloak — dash accessory that lets you dash through enemies.
+- Zephyr Wings — mid-tier wings tuned for smooth horizontal flight.
+- Kinetic Emblem — combined mobility emblem (soles + cloak + wings).
+- Zephyr Elixir — 10-minute buff potion that boosts movement speed, acceleration and wing time.
+
+All recipes use vanilla materials so the mod feels like a natural extension of the base game.
