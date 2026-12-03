@@ -1,15 +1,20 @@
 using Terraria;
+using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
 namespace MotionRush.Items.Accessories
 {
     // Combined endgame mobility accessory: sprint stats + dash + wings in one slot.
-    // Rarity sits right at the vanilla "Light Purple" tier to keep the progression honest.
+    // The wings come from the AutoloadEquip + WingStats registration, like any
+    // other pair of wings.
+    [AutoloadEquip(EquipType.Wings)]
     public class KineticEmblem : ModItem
     {
         public override void SetStaticDefaults()
         {
+            // Fly time: 180 ticks, horizontal speed 10, acceleration x2.5
+            ArmorIDs.Wing.Sets.Stats[Item.wingSlot] = new WingStats(180, 10f, 2.5f);
             Item.ResearchUnlockCount = 1;
         }
 
@@ -31,13 +36,10 @@ namespace MotionRush.Items.Accessories
             player.jumpSpeedBoost += 1.4f;
 
             // Veilstep Cloak
-            if (player.dash != DashID.SolarFlare)
+            if (player.dashType != DashID.SolarFlare)
             {
-                player.dash = DashID.Tabi;
+                player.dashType = DashID.Tabi;
             }
-
-            // Zephyr Wings
-            player.wingTimeMax = 120;
         }
 
         public override void AddRecipes()

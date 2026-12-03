@@ -24,10 +24,11 @@ namespace MotionRush.Items.Accessories
 
         public override void UpdateAccessory(Player player, bool hideVisual)
         {
-            // Only override weaker/no dashes; never downgrade a Solar Flare dash.
-            if (player.dash != DashID.SolarFlare)
+            // dashType is the field that grants a dash (dash is overwritten by
+            // the game every frame). Never downgrade a Solar Flare dash.
+            if (player.dashType != DashID.SolarFlare)
             {
-                player.dash = DashID.Tabi;
+                player.dashType = DashID.Tabi;
             }
         }
 
